@@ -10,7 +10,9 @@ Transitioning into robotics, with the aim of bridging the gap between human brai
 
      * Phase 2 - Adding SLAM + Nav2 for full autonomous navigation. - COMPLETED
   
-     * Phase 3 - Porting to real hardware. 
+     * Phase 3 - Porting to real hardware.
+
+2. **Traffic Scene Detector**
 
 
 ### Featured Projects
