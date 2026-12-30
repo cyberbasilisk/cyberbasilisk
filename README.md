@@ -19,9 +19,10 @@ Transitioning into robotics, with the aim of bridging the gap between human brai
 
 | Project  | Description | Stack |
 |-------|-----|------------|
-| [Autonomous Obstacle-Avoiding Rover](https://github.com/cyberbasilisk/autonomous-obstacle-avoiding-rover) | Reactive obstacle avoidance in simulation, using LIDAR + pub/sub | Ros2, Gazebo, Python |
+|[Autonomous Obstacle-Avoiding Rover](https://github.com/cyberbasilisk/autonomous-obstacle-avoiding-rover) | Reactive obstacle avoidance in simulation, using LIDAR + pub/sub | ROS2, Gazebo, Python |
 |[Face Detection And Anonymization](https://github.com/cyberbasilisk/face-anonymizer)| Detect and anonymize faces in images, videos and live webcam streams. | Python, OpenCV, MediaPipe |
-|[Self-Navigating Mobile Robot](https://github.com/cyberbasilisk/self-navigating-robot)| Localization and full autonomous navigation | Ros2, Gazebo, Nav2, SLAM | 
+|[Self-Navigating Mobile Robot](https://github.com/cyberbasilisk/self-navigating-robot)| Localization and full autonomous navigation | ROS2, Gazebo, Nav2, SLAM | 
+|[Mobile Robot Perception](https://github.com/cyberbasilisk/mobile-robot-perception)| Camera-based perception for a mobile robot | ROS2, Gazebo, YOLO |
 
 ### Tools & Tech
 
